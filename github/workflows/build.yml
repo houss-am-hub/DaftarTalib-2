@@ -1,4 +1,4 @@
-name: Build Daftar Talib APK
+name: Daftar Talib Android Build
 
 on:
   push:
